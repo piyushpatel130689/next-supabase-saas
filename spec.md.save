@@ -1,0 +1,25 @@
+Build a SaaS web application using:
+
+Stack
+- Next.js 14
+- TypeScript
+- TailwindCSS
+- Supabase
+- Deployment on Vercel
+
+Features
+
+Authentication
+- Email signup
+- Email login
+- Logout
+- Protected routes
+
+Pages
+- Landing page
+- Login
+- Signup
+- Dashboard
+- Projects page
+- Profile page
+- Settings page
